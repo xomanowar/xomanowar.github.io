@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>DocRecorder (com.tarvis.doc_recorder) | Official HTTPS Privacy Policy</title>
+  <style>
+    :root {
+      --bg-main: #08101E;
+      --bg-card: #0E1B2E;
+      --bg-pill: #1A1423;
+      --border: #2C2038;
+      --accent: #F43F5E;
+      --accent-dim: #E11D48;
+      --text-primary: #F8FAFC;
+      --text-secondary: #94A3B8;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      padding: 28px 16px 60px;
+      background: var(--bg-main);
+      color: var(--text-primary);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      line-height: 1.65;
+    }
+    .wrap { max-width: 780px; margin: 0 auto; }
+    .nav-top { margin-bottom: 14px; font-size: 14px; }
+    .hero {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-top: 4px solid var(--accent);
+      border-radius: 16px;
+      padding: 24px;
+      margin-bottom: 20px;
+      box-shadow: 0 12px 28px rgba(0, 0, 0, 0.35);
+    }
+    .badge {
+      display: inline-block;
+      background: rgba(244, 63, 94, 0.15);
+      color: #FDA4AF;
+      border: 1px solid var(--accent-dim);
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 0.5px;
+      padding: 4px 12px;
+      border-radius: 999px;
+      margin-bottom: 10px;
+    }
+    h1 { margin: 4px 0 8px; font-size: 26px; letter-spacing: -0.3px; }
+    h2 { margin: 0 0 10px; font-size: 18px; color: #FDA4AF; }
+    p { margin: 0 0 12px; color: var(--text-secondary); }
+    .card {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 20px 22px;
+      margin-bottom: 16px;
+    }
+    ul { margin: 8px 0 0; padding-left: 20px; color: var(--text-secondary); }
+    li { margin-bottom: 8px; }
+    strong { color: var(--text-primary); }
+    code {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      background: var(--bg-pill);
+      color: #FDA4AF;
+      padding: 2px 6px;
+      border-radius: 6px;
+      font-size: 13px;
+    }
+    .footer {
+      text-align: center;
+      font-size: 13px;
+      color: var(--text-secondary);
+      margin-top: 28px;
+    }
+    a { color: #FDA4AF; text-decoration: none; }
+    a:hover { text-decoration: underline; }
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <div class="nav-top"><a href="index.html">&larr; Back to Tarvis Apps Privacy Directory</a></div>
+    <section class="hero">
+      <span class="badge">ZERO INTERNET PERMISSION • 100% LOCAL AUDIO VAULT</span>
+      <h1>DocRecorder Privacy Policy</h1>
+      <p><strong>Application:</strong> DocRecorder (<code>com.tarvis.doc_recorder</code>) | <strong>Effective Date:</strong> December 7, 2026</p>
+      <p>DocRecorder is an air-gapped, 100% offline clinical consultation and personal voice recorder for Android. Your audio recordings, pre-visit questions, and timestamped notes never leave your phone unless you explicitly export or share them.</p>
+    </section>
+
+    <section class="card">
+      <h2>1. Compile-Time Zero-Internet Guarantee</h2>
+      <p>DocRecorder explicitly removes <code>android.permission.INTERNET</code> from its compiled Android manifest using <code>tools:node="remove"</code>. Because the Android operating system blocks any package without the Internet permission from opening network connections, DocRecorder cannot upload recordings or notes to any cloud server.</p>
+    </section>
+
+    <section class="card">
+      <h2>2. Microphone Permission &amp; On-Device Audio Storage</h2>
+      <ul>
+        <li><strong>User-Initiated Recording Only:</strong> DocRecorder accesses the device microphone (<code>android.permission.RECORD_AUDIO</code>) and Android Foreground Service (<code>FOREGROUND_SERVICE_MICROPHONE</code>) strictly when you tap <strong>Start Visit Recording</strong>.</li>
+        <li><strong>Local M4A Checkpoints:</strong> Audio is encoded locally into <code>.m4a</code> AAC files inside the app's private on-device storage directory (<code>getFilesDir()</code>) with 5-minute auto-save segments stitched locally via Android's native <code>MediaExtractor</code> and <code>MediaMuxer</code>.</li>
+        <li><strong>Explicit User Export &amp; Deletion:</strong> Recordings remain exclusively on your handset until you delete them or choose to share a recording or <code>.zip</code> backup via Android's standard system share sheet (<code>FileProvider</code>).</li>
+      </ul>
+    </section>
+
+    <section class="card">
+      <h2>3. Zero Data Collection &amp; Zero Third-Party Sharing</h2>
+      <ul>
+        <li><strong>Personal &amp; Health Data Collected by Developer:</strong> None (0 bytes).</li>
+        <li><strong>Cloud Transcription or Third-Party SDKs:</strong> None. DocRecorder contains zero third-party analytics, zero advertising SDKs, zero cloud speech-to-text APIs, and zero telemetry beacons.</li>
+      </ul>
+    </section>
+
+    <section class="card">
+      <h2>4. Developer Contact Information</h2>
+      <p>For questions regarding this Privacy Policy or to verify the zero-internet APK/AAB manifest via <code>aapt2 dump permissions</code>, contact Tarvis Studio through the support email listed on the Google Play Store page for <code>com.tarvis.doc_recorder</code> (<a href="index.html">Tarvis Apps Home</a> | <a href="testers.html">Tester Guide</a>).</p>
+    </section>
+
+    <footer class="footer">
+      &copy; 2026 Tarvis Studio • DocRecorder (<code>com.tarvis.doc_recorder</code>) • Zero Internet Permission
+    </footer>
+  </main>
+</body>
+</html>

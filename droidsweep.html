@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>DroidSweep &amp; DroidSweep Pro | Official HTTPS Privacy Policy</title>
+  <style>
+    :root {
+      --bg-main: #08101E;
+      --bg-card: #0E1B2E;
+      --bg-pill: #132742;
+      --border: #1E3454;
+      --accent: #00E676;
+      --accent-dim: #10B981;
+      --text-primary: #F8FAFC;
+      --text-secondary: #94A3B8;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      padding: 28px 16px 60px;
+      background: var(--bg-main);
+      color: var(--text-primary);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      line-height: 1.65;
+    }
+    .wrap { max-width: 780px; margin: 0 auto; }
+    .nav-top { margin-bottom: 14px; font-size: 14px; }
+    .hero {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-top: 4px solid var(--accent);
+      border-radius: 16px;
+      padding: 24px;
+      margin-bottom: 20px;
+      box-shadow: 0 12px 28px rgba(0, 0, 0, 0.35);
+    }
+    .badge {
+      display: inline-block;
+      background: rgba(0, 230, 118, 0.14);
+      color: var(--accent);
+      border: 1px solid var(--accent-dim);
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 0.5px;
+      padding: 4px 12px;
+      border-radius: 999px;
+      margin-bottom: 10px;
+    }
+    h1 { margin: 4px 0 8px; font-size: 26px; letter-spacing: -0.3px; }
+    h2 { margin: 0 0 10px; font-size: 18px; color: var(--accent); }
+    p { margin: 0 0 12px; color: var(--text-secondary); }
+    .card {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 20px 22px;
+      margin-bottom: 16px;
+    }
+    ul { margin: 8px 0 0; padding-left: 20px; color: var(--text-secondary); }
+    li { margin-bottom: 8px; }
+    strong { color: var(--text-primary); }
+    code {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      background: var(--bg-pill);
+      color: var(--accent);
+      padding: 2px 6px;
+      border-radius: 6px;
+      font-size: 13px;
+    }
+    .footer {
+      text-align: center;
+      font-size: 13px;
+      color: var(--text-secondary);
+      margin-top: 28px;
+    }
+    a { color: var(--accent); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <div class="nav-top"><a href="index.html">&larr; Back to Tarvis Apps Privacy Directory</a></div>
+    <section class="hero">
+      <span class="badge">ON-DEVICE PACKAGE FORENSICS • ZERO DEVELOPER TELEMETRY</span>
+      <h1>DroidSweep &amp; DroidSweep Pro Privacy Policy</h1>
+      <p><strong>Packages:</strong> <code>com.tarvis.droidsweep</code> &amp; <code>com.tarvis.droidsweep_pro</code> | <strong>Effective Date:</strong> December 7, 2026</p>
+      <p>DroidSweep and DroidSweep Pro are on-device Android package inspection, bloatware auditing, and Shizuku-assisted debloating utilities. Your installed app inventory is analyzed strictly on your handset and is never transmitted to Tarvis Studio.</p>
+    </section>
+
+    <section class="card">
+      <h2>1. DroidSweep Standard (<code>com.tarvis.droidsweep</code>) - Zero Internet</h2>
+      <p>DroidSweep Standard explicitly strips <code>android.permission.INTERNET</code> at compile time using <code>tools:node="remove"</code>. All package scanning (<code>QUERY_ALL_PACKAGES</code>) against the built-in 480+ UAD-ng rule catalog, Shizuku commands, and Restore Vault snapshots occur 100% offline with zero network capability.</p>
+    </section>
+
+    <section class="card">
+      <h2>2. DroidSweep Pro (<code>com.tarvis.droidsweep_pro</code>) - Optional User API Key</h2>
+      <ul>
+        <li><strong>100% Local Default Operation:</strong> Package manifest auditing, permission-vs-purpose scoring, and Shizuku debloat actions run locally on your device.</li>
+        <li><strong>Optional Bring-Your-Own Gemini Key:</strong> If you optionally enter your personal Google Gemini API key to run AI Manifest X-Ray or Screenshot Sleuth, requests travel directly from your device to <code>https://generativelanguage.googleapis.com</code>. Tarvis Studio operates zero intermediary servers and never sees your API key or package list.</li>
+      </ul>
+    </section>
+
+    <section class="card">
+      <h2>3. Use of <code>QUERY_ALL_PACKAGES</code> Permission</h2>
+      <p>Because DroidSweep's core user-facing purpose is auditing pre-installed carrier/OEM bloatware and background adware packages on the user's phone, it queries the local Android <code>PackageManager</code> strictly on-device when you launch a scan. Installed package inventories are never uploaded, shared, or monetized.</p>
+    </section>
+
+    <section class="card">
+      <h2>4. Zero Data Collection, Ads, or Analytics</h2>
+      <ul>
+        <li><strong>Collected or Shared User Data:</strong> None (0 bytes collected or shared with third parties).</li>
+        <li><strong>Tracking &amp; Ad SDKs:</strong> None. Zero analytics trackers, zero crash beacons, and zero advertising IDs.</li>
+      </ul>
+    </section>
+
+    <section class="card">
+      <h2>5. Developer Contact Information</h2>
+      <p>For questions about this policy, contact Tarvis Studio via the support email listed on the Google Play Store listing for DroidSweep (<a href="index.html">Tarvis Apps Home</a> | <a href="testers.html">Tester Guide</a>).</p>
+    </section>
+
+    <footer class="footer">
+      &copy; 2026 Tarvis Studio • DroidSweep &amp; DroidSweep Pro • On-Device Privacy
+    </footer>
+  </main>
+</body>
+</html>

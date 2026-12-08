@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Tarvis Apps | Privacy-First Mobile Utilities &amp; Beta Hub</title>
+  <style>
+    :root {
+      --bg-main: #08101E;
+      --bg-card: #0E1B2E;
+      --bg-pill: #132742;
+      --border: #1E3454;
+      --accent: #00E676;
+      --accent-dim: #10B981;
+      --text-primary: #F8FAFC;
+      --text-secondary: #94A3B8;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      padding: 28px 16px 60px;
+      background: var(--bg-main);
+      color: var(--text-primary);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      line-height: 1.65;
+    }
+    .wrap { max-width: 840px; margin: 0 auto; }
+    .hero {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-top: 4px solid var(--accent);
+      border-radius: 16px;
+      padding: 26px 24px;
+      margin-bottom: 22px;
+      box-shadow: 0 12px 28px rgba(0, 0, 0, 0.35);
+    }
+    .badge {
+      display: inline-block;
+      background: rgba(0, 230, 118, 0.14);
+      color: var(--accent);
+      border: 1px solid var(--accent-dim);
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 0.5px;
+      padding: 4px 12px;
+      border-radius: 999px;
+      margin-bottom: 10px;
+    }
+    h1 { margin: 4px 0 10px; font-size: 28px; letter-spacing: -0.3px; }
+    h2 { margin: 0 0 8px; font-size: 19px; color: var(--text-primary); }
+    p { margin: 0 0 12px; color: var(--text-secondary); }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(340px, 1fr));
+      gap: 16px;
+      margin-bottom: 20px;
+    }
+    .card {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 20px 22px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+    .card-highlight {
+      border-color: var(--accent-dim);
+      background: linear-gradient(145deg, #0E1B2E 0%, #10253F 100%);
+    }
+    .pkg {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      background: var(--bg-pill);
+      color: var(--accent);
+      padding: 2px 8px;
+      border-radius: 6px;
+      font-size: 12px;
+      display: inline-block;
+      margin-bottom: 10px;
+    }
+    .btn {
+      display: inline-block;
+      background: var(--bg-pill);
+      color: var(--accent);
+      border: 1px solid var(--accent-dim);
+      padding: 9px 14px;
+      border-radius: 10px;
+      font-weight: 600;
+      font-size: 14px;
+      text-decoration: none;
+      text-align: center;
+      margin-top: 8px;
+    }
+    .btn-primary { background: var(--accent); color: #06121E; border-color: var(--accent); }
+    .footer { text-align: center; font-size: 13px; color: var(--text-secondary); margin-top: 28px; }
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <section class="hero">
+      <span class="badge">TARVIS STUDIO • ON-DEVICE ANDROID UTILITIES</span>
+      <h1>Tarvis Apps - Privacy-First Mobile Utilities</h1>
+      <p>Official HTTPS Privacy Policy directory and Google Play Beta Tester Onboarding Hub. Every Tarvis utility is engineered for local on-device execution with zero ad networks, zero analytics trackers, and zero cloud data brokerage.</p>
+      <a class="btn btn-primary" href="testers.html">Open 3-Step Beta Tester Guide &rarr;</a>
+    </section>
+
+    <div class="grid">
+      <article class="card">
+        <div>
+          <span class="pkg">com.tarvis.scrubshare</span>
+          <h2>ScrubShare</h2>
+          <p>Zero-internet Android share-sheet EXIF, GPS, and camera serial number stripper with tactical touch redaction (Pixelate, Blur, Blackout) and pixel-only bitmap re-encoding.</p>
+        </div>
+        <a class="btn" href="scrubshare.html">View ScrubShare Privacy Policy</a>
+      </article>
+
+      <article class="card">
+        <div>
+          <span class="pkg">com.tarvis.doc_recorder</span>
+          <h2>DocRecorder</h2>
+          <p>100% offline clinical consultation recorder with Android foreground microphone lock, 5-minute auto-save checkpoints, lossless M4A stitching, and 1-tap timestamp bookmarks.</p>
+        </div>
+        <a class="btn" href="docrecorder.html">View DocRecorder Privacy Policy</a>
+      </article>
+
+      <article class="card">
+        <div>
+          <span class="pkg">com.tarvis.repair_guide</span>
+          <h2>Repair Guide</h2>
+          <p>Offline home repair and maintenance vault with 223 step-by-step fix guides, safety shutoffs, 960px photo attachments, Youth Safe Mode, and optional user-key Gemini diagnostics.</p>
+        </div>
+        <a class="btn" href="repairguide.html">View Repair Guide Privacy Policy</a>
+      </article>
+
+      <article class="card">
+        <div>
+          <span class="pkg">com.tarvis.droidsweep / com.tarvis.droidsweep_pro</span>
+          <h2>DroidSweep &amp; DroidSweep Pro</h2>
+          <p>On-device Android 16 bloatware radar, 480+ UAD-ng debloat rules, Restore Vault, Shizuku 1-tap package manager, and optional user-key manifest forensics.</p>
+        </div>
+        <a class="btn" href="droidsweep.html">View DroidSweep Privacy Policy</a>
+      </article>
+    </div>
+
+    <section class="card card-highlight">
+      <h2>Friends &amp; Family Google Play Beta Tester Onboarding</h2>
+      <p>Helping test our apps on Google Play? Follow the quick 3-step checklist to join the Google Tester Group, opt in on Google Play, and keep the app installed for 14 days.</p>
+      <a class="btn btn-primary" href="testers.html">Launch Beta Tester Onboarding Card</a>
+    </section>
+
+    <footer class="footer">
+      &copy; 2026 Tarvis Studio • Zero Analytics • Zero Ad SDKs • 100% User-Controlled Privacy
+    </footer>
+  </main>
+</body>
+</html>
