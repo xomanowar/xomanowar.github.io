@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Rotary Ringer (com.tarvis.rotary_ringer) | Official HTTPS Privacy Policy</title>
+  <style>
+    :root {
+      --bg-main: #08101E;
+      --bg-card: #0E1B2E;
+      --bg-pill: #231D0F;
+      --border: #3B3014;
+      --accent: #FACC15;
+      --accent-dim: #EAB308;
+      --text-primary: #F8FAFC;
+      --text-secondary: #94A3B8;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      padding: 28px 16px 60px;
+      background: var(--bg-main);
+      color: var(--text-primary);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      line-height: 1.65;
+    }
+    .wrap { max-width: 780px; margin: 0 auto; }
+    .nav-top { margin-bottom: 14px; font-size: 14px; }
+    .hero {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-top: 4px solid var(--accent);
+      border-radius: 16px;
+      padding: 24px;
+      margin-bottom: 20px;
+      box-shadow: 0 12px 28px rgba(0, 0, 0, 0.35);
+    }
+    .badge {
+      display: inline-block;
+      background: rgba(250, 204, 21, 0.14);
+      color: #FDE047;
+      border: 1px solid var(--accent-dim);
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 0.5px;
+      padding: 4px 12px;
+      border-radius: 999px;
+      margin-bottom: 10px;
+    }
+    h1 { margin: 4px 0 8px; font-size: 26px; letter-spacing: -0.3px; }
+    h2 { margin: 0 0 10px; font-size: 18px; color: #FDE047; }
+    p { margin: 0 0 12px; color: var(--text-secondary); }
+    .card {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 20px 22px;
+      margin-bottom: 16px;
+    }
+    ul { margin: 8px 0 0; padding-left: 20px; color: var(--text-secondary); }
+    li { margin-bottom: 8px; }
+    strong { color: var(--text-primary); }
+    code {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      background: var(--bg-pill);
+      color: #FDE047;
+      padding: 2px 6px;
+      border-radius: 6px;
+      font-size: 13px;
+    }
+    .footer {
+      text-align: center;
+      font-size: 13px;
+      color: var(--text-secondary);
+      margin-top: 28px;
+    }
+    a { color: #FDE047; text-decoration: none; }
+    a:hover { text-decoration: underline; }
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <div class="nav-top"><a href="index.html">&larr; Back to Tarvis Apps Privacy Directory</a></div>
+    <section class="hero">
+      <span class="badge">ZERO INTERNET PERMISSION • VOLATILE RAM ACOUSTIC DETECTOR • TOOLS</span>
+      <h1>Rotary Ringer Privacy Policy</h1>
+      <p><strong>Application:</strong> Rotary Ringer (<code>com.tarvis.rotary_ringer</code>) | <strong>Category:</strong> Tools | <strong>Effective Date:</strong> December 8, 2026</p>
+      <p>Rotary Ringer is a 100% offline phone locator utility that rings a synthesized rotary bell and flashes the camera torch when you clap three times or speak your wake word across the room.</p>
+    </section>
+
+    <section class="card">
+      <h2>1. Compile-Time Zero-Internet Guarantee</h2>
+      <p>Rotary Ringer explicitly removes <code>android.permission.INTERNET</code> from its compiled Android manifest at compile time using <code>tools:node="remove"</code>. Because the Android operating system prevents any package without the Internet permission from opening network sockets, Rotary Ringer transmits zero data off-device.</p>
+    </section>
+
+    <section class="card">
+      <h2>2. Microphone Processing Strictly in Volatile RAM</h2>
+      <ul>
+        <li><strong>User-Armed Detection Only:</strong> Rotary Ringer uses <code>android.permission.RECORD_AUDIO</code> and <code>android.permission.FOREGROUND_SERVICE_MICROPHONE</code> strictly while you explicitly arm <strong>Rotary Guard</strong> (with a persistent status notification and 1-tap <strong>Disarm</strong> action).</li>
+        <li><strong>Volatile RAM Transient &amp; Wake-Word Matching:</strong> Microphone PCM frames are analyzed in real time strictly inside volatile on-device RAM to detect 3-clap acoustic transients and offline wake words (such as <code>RING RING</code> or <code>OPERATOR</code>) and are discarded immediately after each buffer window.</li>
+        <li><strong>Zero Background Audio Recordings Stored:</strong> Guard monitoring stores zero background audio recordings to disk. Only if you manually record an optional 6-second custom alarm ringtone in Bell &amp; Vault is that file saved to private local app storage (<code>getFilesDir()</code>).</li>
+      </ul>
+    </section>
+
+    <section class="card">
+      <h2>3. Optional Notification Listener &amp; Hiding-Spot Vault</h2>
+      <ul>
+        <li><strong>Optional Text-to-Ring Phrase Check:</strong> If you enable Notification Access, incoming notification text is compared in memory against your user-chosen ring phrase to trigger the rotary alarm locally. Zero message contents are logged, saved, or transmitted.</li>
+        <li><strong>Local Hiding-Spot Checklist:</strong> Hiding-spot checklists, photos, and portable <code>.zip</code> backups remain 100% inside local device storage under your control.</li>
+        <li><strong>Zero Ads or Analytics:</strong> Rotary Ringer embeds zero advertising SDKs, zero analytics trackers, and zero telemetry beacons.</li>
+      </ul>
+    </section>
+
+    <section class="card">
+      <h2>4. Developer Contact Information</h2>
+      <p>For questions regarding this Privacy Policy or to verify the zero-internet APK/AAB manifest via <code>aapt2 dump permissions</code>, contact Tarvis Studio through the developer support email listed on the Google Play Store listing for <code>com.tarvis.rotary_ringer</code> (<a href="index.html">Tarvis Apps Home</a> | <a href="testers.html">Tester Guide</a>).</p>
+    </section>
+
+    <footer class="footer">
+      &copy; 2026 Tarvis Studio • Rotary Ringer (<code>com.tarvis.rotary_ringer</code>) • Zero Internet Permission
+    </footer>
+  </main>
+</body>
+</html>
