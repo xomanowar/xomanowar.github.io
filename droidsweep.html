@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>DroidSweep &amp; DroidSweep Pro | Official HTTPS Privacy Policy</title>
+  <title>DroidSweep (com.tarvis.droidsweep) | Official HTTPS Privacy Policy</title>
   <style>
     :root {
       --bg-main: #08101E;
@@ -82,32 +82,27 @@
   <main class="wrap">
     <div class="nav-top"><a href="index.html">&larr; Back to Tarvis Apps Privacy Directory</a></div>
     <section class="hero">
-      <span class="badge">ON-DEVICE PACKAGE FORENSICS • ZERO DEVELOPER TELEMETRY</span>
-      <h1>DroidSweep &amp; DroidSweep Pro Privacy Policy</h1>
-      <p><strong>Packages:</strong> <code>com.tarvis.droidsweep</code> &amp; <code>com.tarvis.droidsweep_pro</code> | <strong>Effective Date:</strong> December 7, 2026</p>
-      <p>DroidSweep and DroidSweep Pro are on-device Android package inspection, bloatware auditing, and Shizuku-assisted debloating utilities. Your installed app inventory is analyzed strictly on your handset and is never transmitted to Tarvis Studio.</p>
+      <span class="badge">COMPILE-TIME ZERO-INTERNET • ON-DEVICE PACKAGE AUDITOR</span>
+      <h1>DroidSweep Privacy Policy</h1>
+      <p><strong>Application:</strong> DroidSweep (<code>com.tarvis.droidsweep</code>) | <strong>Category:</strong> Tools | <strong>Effective Date:</strong> December 12, 2026</p>
+      <p>DroidSweep is a 100% offline Android package security auditor, bloatware inspector, and Shizuku-assisted debloating utility. Your installed app inventory is analyzed strictly on your handset and is never transmitted off-device.</p>
     </section>
 
     <section class="card">
-      <h2>1. DroidSweep Standard (<code>com.tarvis.droidsweep</code>) - Zero Internet</h2>
-      <p>DroidSweep Standard explicitly strips <code>android.permission.INTERNET</code> at compile time using <code>tools:node="remove"</code>. All package scanning (<code>QUERY_ALL_PACKAGES</code>) against the built-in 480+ UAD-ng rule catalog, Shizuku commands, and Restore Vault snapshots occur 100% offline with zero network capability.</p>
+      <h2>1. Compile-Time Zero-Internet Architecture (<code>0-INTERNET</code>)</h2>
+      <p>DroidSweep explicitly removes <code>android.permission.INTERNET</code> at compile time using <code>tools:node="remove"</code>. The Android operating system physically prevents DroidSweep from opening network sockets. All package scanning against the built-in 480+ UAD-ng rule catalog, Guided Mode-1 App Info stepping, Shizuku Mode-2 commands, ADB script exports, and <code>.zip</code> Restore Vault snapshots occur 100% offline.</p>
     </section>
 
     <section class="card">
-      <h2>2. DroidSweep Pro (<code>com.tarvis.droidsweep_pro</code>) - Optional User API Key</h2>
+      <h2>2. Local-Only Use of <code>QUERY_ALL_PACKAGES</code> Permission</h2>
       <ul>
-        <li><strong>100% Local Default Operation:</strong> Package manifest auditing, permission-vs-purpose scoring, and Shizuku debloat actions run locally on your device.</li>
-        <li><strong>Optional Bring-Your-Own Gemini Key:</strong> If you optionally enter your personal Google Gemini API key to run AI Manifest X-Ray or Screenshot Sleuth, requests travel directly from your device to <code>https://generativelanguage.googleapis.com</code>. Tarvis Studio operates zero intermediary servers and never sees your API key or package list.</li>
+        <li><strong>Core On-Device Package Security &amp; Permission Auditor:</strong> Because DroidSweep's primary user-facing purpose is auditing pre-installed carrier/OEM bloatware, system packages, and background adware holding sensitive permissions (Microphone, Camera, Location, Contacts, SMS) across the user's phone, it queries the local Android <code>PackageManager</code> via <code>QUERY_ALL_PACKAGES</code> strictly on-device when you launch a scan.</li>
+        <li><strong>Zero Off-Device Transmission:</strong> Installed package lists and permission audits remain 100% on your handset and are never uploaded, shared, or monetized.</li>
       </ul>
     </section>
 
     <section class="card">
-      <h2>3. Use of <code>QUERY_ALL_PACKAGES</code> Permission</h2>
-      <p>Because DroidSweep's core user-facing purpose is auditing pre-installed carrier/OEM bloatware and background adware packages on the user's phone, it queries the local Android <code>PackageManager</code> strictly on-device when you launch a scan. Installed package inventories are never uploaded, shared, or monetized.</p>
-    </section>
-
-    <section class="card">
-      <h2>4. Zero Data Collection, Ads, or Analytics</h2>
+      <h2>3. Zero Data Collection, Ads, or Analytics</h2>
       <ul>
         <li><strong>Collected or Shared User Data:</strong> None (0 bytes collected or shared with third parties).</li>
         <li><strong>Tracking &amp; Ad SDKs:</strong> None. Zero analytics trackers, zero crash beacons, and zero advertising IDs.</li>
@@ -115,12 +110,12 @@
     </section>
 
     <section class="card">
-      <h2>5. Developer Contact Information</h2>
-      <p>For questions about this policy, contact Tarvis Studio via the support email listed on the Google Play Store listing for DroidSweep (<a href="index.html">Tarvis Apps Home</a> | <a href="testers.html">Tester Guide</a>).</p>
+      <h2>4. Developer Contact Information</h2>
+      <p>For questions about this policy, contact Tarvis Studio via the support email listed on the Google Play Store listing for <code>com.tarvis.droidsweep</code> (<a href="index.html">Tarvis Apps Home</a> | <a href="droidsweeppro.html">DroidSweep Pro Policy</a> | <a href="testers.html">Tester Guide</a>).</p>
     </section>
 
     <footer class="footer">
-      &copy; 2026 Tarvis Studio • DroidSweep &amp; DroidSweep Pro • On-Device Privacy
+      &copy; 2026 Tarvis Studio • DroidSweep (<code>com.tarvis.droidsweep</code>) • Compile-Time Zero-Internet
     </footer>
   </main>
 </body>

@@ -16,70 +16,29 @@
     }
     .wrap { max-width: 840px; margin: 0 auto; }
     .hero {
-      background: var(--bg-card);
-      border: 1px solid var(--border);
-      border-top: 4px solid var(--accent);
-      border-radius: 16px;
-      padding: 26px 24px;
-      margin-bottom: 22px;
-      box-shadow: 0 12px 28px rgba(0, 0, 0, 0.35);
+      background: var(--bg-card); border: 1px solid var(--border); border-top: 4px solid var(--accent);
+      border-radius: 16px; padding: 26px 24px; margin-bottom: 22px; box-shadow: 0 12px 28px rgba(0, 0, 0, 0.35);
     }
     .badge {
-      display: inline-block;
-      background: rgba(0, 230, 118, 0.14);
-      color: var(--accent);
-      border: 1px solid var(--accent-dim);
-      font-size: 12px;
-      font-weight: 700;
-      letter-spacing: 0.5px;
-      padding: 4px 12px;
-      border-radius: 999px;
-      margin-bottom: 10px;
+      display: inline-block; background: rgba(0, 230, 118, 0.14); color: var(--accent); border: 1px solid var(--accent-dim);
+      font-size: 12px; font-weight: 700; letter-spacing: 0.5px; padding: 4px 12px; border-radius: 999px; margin-bottom: 10px;
     }
     h1 { margin: 4px 0 10px; font-size: 28px; letter-spacing: -0.3px; }
     h2 { margin: 0 0 8px; font-size: 19px; color: var(--text-primary); }
     p { margin: 0 0 12px; color: var(--text-secondary); }
-    .grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(340px, 1fr));
-      gap: 16px;
-      margin-bottom: 20px;
-    }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(340px, 1fr)); gap: 16px; margin-bottom: 20px; }
     .card {
-      background: var(--bg-card);
-      border: 1px solid var(--border);
-      border-radius: 14px;
-      padding: 20px 22px;
-      display: flex;
-      flex-direction: column;
-      justify-content: space-between;
+      background: var(--bg-card); border: 1px solid var(--border); border-radius: 14px;
+      padding: 20px 22px; display: flex; flex-direction: column; justify-content: space-between;
     }
-    .card-highlight {
-      border-color: var(--accent-dim);
-      background: linear-gradient(145deg, #0E1B2E 0%, #10253F 100%);
-    }
+    .card-highlight { border-color: var(--accent-dim); background: linear-gradient(145deg, #0E1B2E 0%, #10253F 100%); }
     .pkg {
-      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
-      background: var(--bg-pill);
-      color: var(--accent);
-      padding: 2px 8px;
-      border-radius: 6px;
-      font-size: 12px;
-      display: inline-block;
-      margin-bottom: 10px;
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; background: var(--bg-pill);
+      color: var(--accent); padding: 2px 8px; border-radius: 6px; font-size: 12px; display: inline-block; margin-bottom: 10px;
     }
     .btn {
-      display: inline-block;
-      background: var(--bg-pill);
-      color: var(--accent);
-      border: 1px solid var(--accent-dim);
-      padding: 9px 14px;
-      border-radius: 10px;
-      font-weight: 600;
-      font-size: 14px;
-      text-decoration: none;
-      text-align: center;
-      margin-top: 8px;
+      display: inline-block; background: var(--bg-pill); color: var(--accent); border: 1px solid var(--accent-dim);
+      padding: 9px 14px; border-radius: 10px; font-weight: 600; font-size: 14px; text-decoration: none; text-align: center; margin-top: 8px;
     }
     .btn-primary { background: var(--accent); color: #06121E; border-color: var(--accent); }
     .footer { text-align: center; font-size: 13px; color: var(--text-secondary); margin-top: 28px; }
@@ -151,11 +110,29 @@
 
       <article class="card">
         <div>
-          <span class="pkg">com.tarvis.droidsweep / com.tarvis.droidsweep_pro</span>
-          <h2>DroidSweep &amp; DroidSweep Pro</h2>
-          <p>On-device Android 16 bloatware radar, 480+ UAD-ng debloat rules, Restore Vault, Shizuku 1-tap package manager, and optional user-key manifest forensics.</p>
+          <span class="pkg">com.tarvis.droidsweep</span>
+          <h2>DroidSweep</h2>
+          <p>Compile-time zero-internet Android package auditor with 480+ UAD-ng bloatware rules, creepy permission radar, Restore Vault, and Shizuku 1-tap package manager.</p>
         </div>
         <a class="btn" href="droidsweep.html">View DroidSweep Privacy Policy</a>
+      </article>
+
+      <article class="card">
+        <div>
+          <span class="pkg">com.tarvis.droidsweep_pro</span>
+          <h2>DroidSweep Pro</h2>
+          <p>On-device Android package auditor and Shizuku debloater with optional user-supplied Google AI Studio key sent directly to generativelanguage.googleapis.com only on explicit user action.</p>
+        </div>
+        <a class="btn" href="droidsweeppro.html">View DroidSweep Pro Privacy Policy</a>
+      </article>
+
+      <article class="card">
+        <div>
+          <span class="pkg">com.pocketshield.app</span>
+          <h2>PocketShield</h2>
+          <p>Local-only Android VpnService DNS privacy firewall and OEM telemetry filter with 80,000+ on-device threat rules, zero remote VPN servers, and zero off-device data collection.</p>
+        </div>
+        <a class="btn" href="pocketshield.html">View PocketShield Privacy Policy</a>
       </article>
     </div>
 

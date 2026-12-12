@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>PocketShield (com.pocketshield.app) | Official HTTPS Privacy Policy</title>
+  <style>
+    :root {
+      --bg-main: #090F0D; --bg-card: #111C18; --bg-pill: #182822; --border: #223930;
+      --accent: #34D399; --accent-dim: #10B981; --text-primary: #F8FAFC; --text-secondary: #94A3B8;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0; padding: 28px 16px 60px; background: var(--bg-main); color: var(--text-primary);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; line-height: 1.65;
+    }
+    .wrap { max-width: 780px; margin: 0 auto; }
+    .nav-top { margin-bottom: 14px; font-size: 14px; }
+    .hero {
+      background: var(--bg-card); border: 1px solid var(--border); border-top: 4px solid var(--accent);
+      border-radius: 16px; padding: 24px; margin-bottom: 20px; box-shadow: 0 12px 28px rgba(0, 0, 0, 0.35);
+    }
+    .badge {
+      display: inline-block; background: rgba(52, 211, 153, 0.14); color: var(--accent);
+      border: 1px solid var(--accent-dim); font-size: 12px; font-weight: 700; letter-spacing: 0.5px;
+      padding: 4px 12px; border-radius: 999px; margin-bottom: 10px;
+    }
+    h1 { margin: 4px 0 8px; font-size: 26px; letter-spacing: -0.3px; }
+    h2 { margin: 0 0 10px; font-size: 18px; color: var(--accent); }
+    p { margin: 0 0 12px; color: var(--text-secondary); }
+    .card {
+      background: var(--bg-card); border: 1px solid var(--border); border-radius: 14px;
+      padding: 20px 22px; margin-bottom: 16px;
+    }
+    ul { margin: 8px 0 0; padding-left: 20px; color: var(--text-secondary); }
+    li { margin-bottom: 8px; }
+    strong { color: var(--text-primary); }
+    code {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      background: var(--bg-pill); color: var(--accent); padding: 2px 6px; border-radius: 6px; font-size: 13px;
+    }
+    .footer { text-align: center; font-size: 13px; color: var(--text-secondary); margin-top: 28px; }
+    a { color: var(--accent); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <div class="nav-top"><a href="index.html">&larr; Back to Tarvis Apps Privacy Directory</a></div>
+    <section class="hero">
+      <span class="badge">LOCAL-ONLY VPNSERVICE DNS FIREWALL • ZERO REMOTE VPN SERVERS</span>
+      <h1>PocketShield Privacy Policy</h1>
+      <p><strong>Application:</strong> PocketShield (<code>com.pocketshield.app</code>) | <strong>Category:</strong> Tools | <strong>Effective Date:</strong> December 12, 2026</p>
+      <p>PocketShield is a local-only Android on-device DNS privacy firewall and telemetry filter. PocketShield filters tracking, malware, and OEM telemetry domains strictly in local handset memory with zero remote VPN servers and zero off-device data collection.</p>
+    </section>
+
+    <section class="card">
+      <h2>1. Local-Only Android <code>VpnService</code> DNS Privacy Firewall</h2>
+      <ul>
+        <li><strong>Local Loopback TUN Interface Only:</strong> PocketShield uses Android's <code>android.net.VpnService</code> solely after explicit in-app Prominent Disclosure consent to establish a local on-device virtual DNS interface (<code>10.215.173.1</code> / <code>fd00:7073:646e:73::1</code>) capturing only DNS port <code>53</code> lookup packets.</li>
+        <li><strong>In-Memory Blocklist Filtering:</strong> Outbound DNS domain names are checked locally in memory against your on-device blocklists (StevenBlack Unified Hosts, OEM Telemetry Shield, and custom rules). Blocked domains receive an immediate local synthetic sinkhole response; allowed DNS queries are forwarded directly from your device to your chosen DNS resolver (Quad9, Cloudflare, AdGuard, Mullvad, or network default).</li>
+        <li><strong>Zero Remote VPN Servers:</strong> General application traffic is never tunneled through any developer or third-party VPN proxy server.</li>
+      </ul>
+    </section>
+
+    <section class="card">
+      <h2>2. Foreground Service (<code>FOREGROUND_SERVICE_SPECIAL_USE</code>) &amp; Split-Tunnel</h2>
+      <ul>
+        <li><strong>User-Controlled Firewall Service:</strong> When you activate the shield, PocketShield runs a foreground service (<code>FOREGROUND_SERVICE_SPECIAL_USE</code>, subtype <code>local_on_device_dns_privacy_firewall</code>) with a persistent notification so Android keeps the local DNS TUN loop alive while you use other apps. You can pause or stop the shield at any time.</li>
+        <li><strong>On-Device Split-Tunnel Bypass (<code>QUERY_ALL_PACKAGES</code>):</strong> PocketShield lists installed apps locally on-device so you can optionally exclude specific apps from the local DNS interface via <code>VpnService.Builder.addDisallowedApplication()</code>. App lists never leave your device.</li>
+      </ul>
+    </section>
+
+    <section class="card">
+      <h2>3. Zero Off-Device Data Collection, Logging, or Sharing</h2>
+      <ul>
+        <li><strong>Collected or Shared User Data:</strong> None (0 bytes). Live DNS query logs exist strictly in a bounded local in-memory ring buffer on your phone for your real-time inspection and can be cleared with one tap.</li>
+        <li><strong>Analytics &amp; Ad SDKs:</strong> None. Zero analytics trackers, zero crash telemetry, and zero advertising identifiers.</li>
+      </ul>
+    </section>
+
+    <section class="card">
+      <h2>4. Developer Contact Information</h2>
+      <p>For questions about this policy, contact Tarvis Studio via the support email listed on the Google Play Store page for <code>com.pocketshield.app</code> (<a href="index.html">Tarvis Apps Home</a> | <a href="testers.html">Tester Guide</a>).</p>
+    </section>
+
+    <footer class="footer">
+      &copy; 2026 Tarvis Studio • PocketShield (<code>com.pocketshield.app</code>) • Zero Remote VPN Servers
+    </footer>
+  </main>
+</body>
+</html>
