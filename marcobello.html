@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>MarcoBello (com.tarvis.marcobello) | Official HTTPS Privacy Policy</title>
+  <style>
+    :root {
+      --bg-marine: #124E78;
+      --bg-deep: #0C3959;
+      --bg-card: #185B88;
+      --border: #C99E4E;
+      --brass: #C99E4E;
+      --cyan: #57D4EB;
+      --parchment: #F2E5C6;
+      --text-muted: #C6E2F2;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      padding: 28px 16px 60px;
+      background: var(--bg-marine);
+      color: var(--parchment);
+      font-family: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      line-height: 1.65;
+    }
+    .wrap { max-width: 780px; margin: 0 auto; }
+    .nav-top { margin-bottom: 14px; font-size: 14px; }
+    .hero {
+      background: var(--bg-deep);
+      border: 2px solid var(--border);
+      border-top: 5px solid var(--cyan);
+      border-radius: 16px;
+      padding: 24px;
+      margin-bottom: 20px;
+      box-shadow: 0 12px 28px rgba(7, 35, 56, 0.45);
+    }
+    .badge {
+      display: inline-block;
+      background: rgba(87, 212, 235, 0.16);
+      color: var(--cyan);
+      border: 1px solid var(--brass);
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 0.5px;
+      padding: 4px 12px;
+      border-radius: 999px;
+      margin-bottom: 10px;
+    }
+    h1 { margin: 4px 0 8px; font-size: 27px; color: var(--parchment); font-family: "Fraunces", Georgia, serif; }
+    h2 { margin: 0 0 10px; font-size: 19px; color: var(--cyan); font-family: "Fraunces", Georgia, serif; }
+    p { margin: 0 0 12px; color: var(--text-muted); }
+    .card {
+      background: var(--bg-card);
+      border: 1px solid var(--brass);
+      border-radius: 14px;
+      padding: 20px 22px;
+      margin-bottom: 16px;
+    }
+    ul { margin: 8px 0 0; padding-left: 20px; color: var(--text-muted); }
+    li { margin-bottom: 8px; }
+    strong { color: var(--parchment); }
+    code {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      background: var(--bg-deep);
+      color: var(--cyan);
+      border: 1px solid rgba(201, 158, 78, 0.45);
+      padding: 2px 6px;
+      border-radius: 6px;
+      font-size: 13px;
+    }
+    .footer { text-align: center; font-size: 13px; color: var(--text-muted); margin-top: 28px; }
+    a { color: var(--cyan); text-decoration: none; font-weight: 600; }
+    a:hover { text-decoration: underline; }
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <div class="nav-top"><a href="index.html">&larr; Back to Tarvis Apps Privacy Directory</a></div>
+    <section class="hero">
+      <span class="badge">COMPILE-TIME 0-INTERNET • EPHEMERAL RAM SONAR • TOOLS</span>
+      <h1>MarcoBello Privacy Policy</h1>
+      <p><strong>Application:</strong> MarcoBello (<code>com.tarvis.marcobello</code>) | <strong>Category:</strong> Tools | <strong>Effective Date:</strong> December 12, 2026</p>
+      <p>MarcoBello is a 100% offline nautical sonar and brass twin-bell phone finder that rings even on Silent mode and pulses a lighthouse camera torch strobe when you clap three times or call out your wake phrase across the room.</p>
+    </section>
+
+    <section class="card">
+      <h2>1. Compile-Time Removal of Internet Permission</h2>
+      <p>MarcoBello explicitly strips <code>android.permission.INTERNET</code> from its compiled Android manifest at build time using <code>tools:node="remove"</code>. Because the Android operating system blocks any package without the Internet permission from opening network sockets, MarcoBello is physically incapable of transmitting audio, settings, or telemetry off your device.</p>
+    </section>
+
+    <section class="card">
+      <h2>2. User-Armed Foreground Microphone &amp; Ephemeral RAM Buffer</h2>
+      <ul>
+        <li><strong>User-Initiated Guard Only:</strong> MarcoBello requests <code>android.permission.RECORD_AUDIO</code> and runs <code>android.permission.FOREGROUND_SERVICE_MICROPHONE</code> strictly when you explicitly tap <strong>Arm Offline Guard</strong>. A persistent status notification remains visible while armed with a 1-tap <strong>Disarm</strong> action.</li>
+        <li><strong>Ephemeral RAM-Only 3-Clap &amp; Wake-Word Buffer:</strong> Incoming PCM microphone frames are inspected inside a short, volatile in-memory ring buffer to detect 3-clap acoustic transients and your offline wake word (such as <code>Marco</code> or <code>Marco Bello</code>) and are overwritten in RAM immediately.</li>
+        <li><strong>Zero Audio Files Recorded or Transmitted:</strong> MarcoBello never records, writes, caches, or transmits audio files to internal storage, SD cards, or external servers.</li>
+      </ul>
+    </section>
+
+    <section class="card">
+      <h2>3. Camera Torch Strobe, Silent-Bypass Bell &amp; Local Preferences</h2>
+      <ul>
+        <li><strong>Flashlight Torch API Only:</strong> The lighthouse strobe uses Android's system <code>CameraManager.setTorchMode()</code> API to blink the rear LED flashlight without requesting <code>android.permission.CAMERA</code> and without capturing images or video.</li>
+        <li><strong>Local Configuration Only:</strong> Your chosen bell profile (<code>Brass Twin-Bell</code>, <code>Harbor Bell &amp; Horn</code>, or <code>Sonar Beacon Ping</code>), sensitivity settings, and local trigger log are stored solely in private on-device app storage (or an optional user-exported <code>.zip</code> backup).</li>
+        <li><strong>Zero Ads or Trackers:</strong> MarcoBello contains zero advertising SDKs, zero analytics frameworks, and zero third-party tracking libraries.</li>
+      </ul>
+    </section>
+
+    <section class="card">
+      <h2>4. Developer Contact &amp; Verification</h2>
+      <p>You can independently verify MarcoBello's zero-internet manifest at any time via <code>aapt2 dump permissions</code>. For privacy questions, contact Tarvis Studio through the support email published on the Google Play Store listing for <code>com.tarvis.marcobello</code> (<a href="index.html">Tarvis Apps Home</a> | <a href="testers.html">Beta Tester Guide</a>).</p>
+    </section>
+
+    <footer class="footer">
+      &copy; 2026 Tarvis Studio • MarcoBello (<code>com.tarvis.marcobello</code>) • Compile-Time Zero-Internet Privacy
+    </footer>
+  </main>
+</body>
+</html>
