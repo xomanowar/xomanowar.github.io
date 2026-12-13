@@ -84,7 +84,7 @@
     <section class="hero">
       <span class="badge">100% LOCAL REPAIR VAULT • ZERO DEVELOPER SERVERS</span>
       <h1>Repair Guide Privacy Policy</h1>
-      <p><strong>Application:</strong> Repair Guide (<code>com.tarvis.repair_guide</code>) | <strong>Effective Date:</strong> December 7, 2026</p>
+      <p><strong>Application:</strong> Repair Guide (<code>com.tarvis.repair_guide</code> v1.1.2) | <strong>Effective Date:</strong> December 13, 2026</p>
       <p>Repair Guide is an offline-first home maintenance and DIY repair companion containing 223 built-in fix guides. All repair lists, notes, and attached photos are stored locally on your device.</p>
     </section>
 
@@ -108,10 +108,11 @@
     </section>
 
     <section class="card">
-      <h2>3. Permissions &amp; Zero Tracking Guarantee</h2>
+      <h2>3. Permissions, Cloud Auto-Backup Off &amp; Local 128 KB Sanitized Diagnostics</h2>
       <ul>
-        <li><strong>Camera Permission (Optional):</strong> Requested only when you tap <strong>Photo</strong> to attach a picture of a household repair item to a local task card.</li>
-        <li><strong>Zero Ads or Analytics:</strong> Repair Guide embeds zero advertising SDKs, zero analytics frameworks, and zero behavioral trackers.</li>
+        <li><strong>Camera &amp; Document Picker:</strong> Camera permission (<code>android.permission.CAMERA</code>) is requested at runtime only when you tap <strong>Take Photo</strong>; tapping <strong>Choose Photo</strong> uses Android's zero-permission system document picker (<code>ACTION_OPEN_DOCUMENT</code>) with zero broad storage permissions.</li>
+        <li><strong>Cloud Auto-Backup Off:</strong> Enforces Android <code>dataExtractionRules</code> and <code>fullBackupContent</code> blocking 100% of Google Cloud Auto-Backup (<code>&lt;cloud-backup&gt;</code>) and excluding API keys from transfers.</li>
+        <li><strong>Local 128 KB Sanitized Diagnostics:</strong> On-device errors are stored strictly in a bounded <code>128 KB</code> PII-scrubbed ring buffer (<code>diag_ring.log</code>) and shared only when you tap <strong>Export Diagnostics</strong>.</li>
       </ul>
     </section>
 
@@ -121,7 +122,7 @@
     </section>
 
     <footer class="footer">
-      &copy; 2026 Tarvis Studio • Repair Guide (<code>com.tarvis.repair_guide</code>) • Local-First Privacy
+      &copy; 2026 Tarvis Studio • Repair Guide (<code>com.tarvis.repair_guide</code> v1.1.2) • Local-First Privacy
     </footer>
   </main>
 </body>

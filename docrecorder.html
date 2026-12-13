@@ -84,7 +84,7 @@
     <section class="hero">
       <span class="badge">ZERO INTERNET PERMISSION • 100% LOCAL AUDIO VAULT • TOOLS / PRODUCTIVITY</span>
       <h1>DocRecorder Privacy Policy</h1>
-      <p><strong>Application:</strong> DocRecorder (<code>com.tarvis.doc_recorder</code>) | <strong>Category:</strong> Tools / Productivity | <strong>Effective Date:</strong> December 8, 2026</p>
+      <p><strong>Application:</strong> DocRecorder (<code>com.tarvis.doc_recorder</code> v1.1.1) | <strong>Category:</strong> Tools / Productivity | <strong>Effective Date:</strong> December 13, 2026</p>
       <p>DocRecorder is an air-gapped, 100% offline appointment, consultation, and meeting voice recorder for Android. Your audio recordings, pre-session checklists, and timestamped notes never leave your phone unless you explicitly export or share them.</p>
     </section>
 
@@ -111,12 +111,20 @@
     </section>
 
     <section class="card">
-      <h2>4. Developer Contact Information</h2>
+      <h2>4. Cloud Auto-Backup Off &amp; Local 128 KB Sanitized Diagnostics</h2>
+      <ul>
+        <li><strong>Cloud Auto-Backup Off:</strong> DocRecorder enforces Android <code>dataExtractionRules</code> and <code>fullBackupContent</code> blocking 100% of Google Cloud Auto-Backup (<code>&lt;cloud-backup&gt;</code>), permitting only local USB cable transfer and user-initiated <code>.zip</code> exports.</li>
+        <li><strong>Local 128 KB Sanitized Diagnostics:</strong> On-device errors are stored strictly in a bounded <code>128 KB</code> PII-scrubbed ring buffer (<code>diag_ring.log</code>) and shared only when you explicitly tap <strong>Export Diagnostics</strong>.</li>
+      </ul>
+    </section>
+
+    <section class="card">
+      <h2>5. Developer Contact Information</h2>
       <p>For questions regarding this Privacy Policy or to verify the zero-internet APK/AAB manifest via <code>aapt2 dump permissions</code>, contact Tarvis Studio through the support email listed on the Google Play Store page for <code>com.tarvis.doc_recorder</code> (<a href="index.html">Tarvis Apps Home</a> | <a href="testers.html">Tester Guide</a>).</p>
     </section>
 
     <footer class="footer">
-      &copy; 2026 Tarvis Studio • DocRecorder (<code>com.tarvis.doc_recorder</code>) • Zero Internet Permission
+      &copy; 2026 Tarvis Studio • DocRecorder (<code>com.tarvis.doc_recorder</code> v1.1.1) • Zero Internet Permission
     </footer>
   </main>
 </body>
