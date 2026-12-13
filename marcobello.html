@@ -80,7 +80,7 @@
     <section class="hero">
       <span class="badge">COMPILE-TIME 0-INTERNET • EPHEMERAL RAM SONAR • TOOLS</span>
       <h1>MarcoBello Privacy Policy</h1>
-      <p><strong>Application:</strong> MarcoBello (<code>com.tarvis.marcobello</code>) | <strong>Category:</strong> Tools | <strong>Effective Date:</strong> December 12, 2026</p>
+      <p><strong>Application:</strong> MarcoBello (<code>com.tarvis.marcobello</code> v1.0.1) | <strong>Category:</strong> Tools | <strong>Effective Date:</strong> December 13, 2026</p>
       <p>MarcoBello is a 100% offline nautical sonar and brass twin-bell phone finder that rings even on Silent mode and pulses a lighthouse camera torch strobe when you clap three times or call out your wake phrase across the room.</p>
     </section>
 
@@ -99,11 +99,11 @@
     </section>
 
     <section class="card">
-      <h2>3. Camera Torch Strobe, Silent-Bypass Bell &amp; Local Preferences</h2>
+      <h2>3. Zero Google Cloud Auto-Backup &amp; Local Sanitized Diagnostics</h2>
       <ul>
-        <li><strong>Flashlight Torch API Only:</strong> The lighthouse strobe uses Android's system <code>CameraManager.setTorchMode()</code> API to blink the rear LED flashlight without requesting <code>android.permission.CAMERA</code> and without capturing images or video.</li>
-        <li><strong>Local Configuration Only:</strong> Your chosen bell profile (<code>Brass Twin-Bell</code>, <code>Harbor Bell &amp; Horn</code>, or <code>Sonar Beacon Ping</code>), sensitivity settings, and local trigger log are stored solely in private on-device app storage (or an optional user-exported <code>.zip</code> backup).</li>
-        <li><strong>Zero Ads or Trackers:</strong> MarcoBello contains zero advertising SDKs, zero analytics frameworks, and zero third-party tracking libraries.</li>
+        <li><strong>Zero Google Cloud Auto-Backup:</strong> MarcoBello enforces strict Android <code>dataExtractionRules</code> and <code>fullBackupContent</code> policies that block 100% of Google Cloud Auto-Backup (<code>&lt;cloud-backup&gt;</code>), permitting only direct local USB cable device-to-device migration (<code>&lt;device-transfer&gt;</code>) and manual user-initiated <code>.zip</code> settings exports.</li>
+        <li><strong>Local-Only 128 KB Sanitized Diagnostics:</strong> Crash and WebView console diagnostics are stored strictly on-device inside a bounded <code>128 KB</code> PII-scrubbed ring buffer (<code>diag_ring.log</code>, excluded from device transfer) and are exported only when you explicitly tap <strong>Export Diagnostics</strong> via the Android Share sheet.</li>
+        <li><strong>Flashlight Torch API &amp; Zero Trackers:</strong> The lighthouse strobe uses Android's system <code>CameraManager.setTorchMode()</code> API without requesting <code>android.permission.CAMERA</code>, and the app contains zero advertising SDKs, analytics frameworks, or trackers.</li>
       </ul>
     </section>
 
